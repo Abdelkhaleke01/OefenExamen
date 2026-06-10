@@ -48,8 +48,9 @@ export default function ChatView({ config, faq, blockedWords, onAdminClick, sess
             content: m.text,
           }));
           reply = await callClaude(history, config);
-        } catch {
-          reply = "Kan geen verbinding maken. Onze producten: " + PRODUCTS.map((p) => `${p.name} ${p.price}`).join(", ");
+        } catch (error) {
+          console.error("API Error:", error);
+          reply = "Sorry, ik kan op dit moment geen verbinding maken. Probeer het later opnieuw!";
         }
       }
     }

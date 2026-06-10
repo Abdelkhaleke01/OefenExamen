@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { css } from "../data/constants";
+import { css } from "../data/constants.js";
 
 export default function BlockedWordsView({ blockedWords, setBlockedWords }) {
   const [input, setInput] = useState("");

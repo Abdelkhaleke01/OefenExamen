@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { INITIAL_FAQ, INITIAL_BLOCKED } from "./data/constants";
-import AdminSidebar from "./components/AdminSidebar";
+import { INITIAL_FAQ, INITIAL_BLOCKED } from "./data/constants.js";
+import AdminSidebar from "./views/AdminSidebar";
 import ChatView from "./views/ChatView";
-import LoginView from "./views/LoginView";
+import LoginView from "./views/LoginView"; 
 import DashboardView from "./views/DashboardView";
 import ConfigView from "./views/ConfigView";
 import FAQView from "./views/FAQView";
